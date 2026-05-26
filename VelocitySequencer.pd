@@ -1,0 +1,617 @@
+#N canvas 163 25 1269 801 12;
+#X obj 61 273 hradio 15 1 0 8 empty empty empty 1 -8 0 10 #fcfcfc #000000
+#000000 0;
+#X obj 36 215 + 1;
+#X obj 64 134 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000
+#000000;
+#X floatatom 61 245 5 0 0 0 - - - 0;
+#X obj 64 153 int 0;
+#X obj 35 187 moses 7;
+#X obj 69 215 - 7, f 4;
+#X obj 66 106 metro 1 120 permin;
+#X obj 214 296 tgl 15 0 empty empty empty 17 7 0 10 #fcfcfc #000000
+#000000 0 1;
+#X obj 61 290 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 47 543 int;
+#X floatatom 64 515 5 0 0 0 - - - 0;
+#X obj 49 459 route 0 1 2 3 4 5 6 7;
+#X obj 44 493 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000
+#000000;
+#X obj 76 290 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 89 543 int;
+#X floatatom 106 515 5 0 0 0 - - - 0;
+#X obj 86 493 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000
+#000000;
+#X obj 91 290 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 130 543 int;
+#X floatatom 147 515 5 0 0 0 - - - 0;
+#X obj 127 493 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 106 290 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 171 543 int;
+#X floatatom 188 515 5 0 0 0 - - - 0;
+#X obj 168 493 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 121 290 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 211 542 int;
+#X floatatom 228 514 5 0 0 0 - - - 0;
+#X obj 208 492 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 136 290 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 253 542 int;
+#X floatatom 270 514 5 0 0 0 - - - 0;
+#X obj 250 492 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 151 290 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 294 542 int;
+#X floatatom 311 514 5 0 0 0 - - - 0;
+#X obj 291 492 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 166 290 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 335 542 int;
+#X floatatom 352 514 5 0 0 0 - - - 0;
+#X obj 332 492 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X floatatom 49 604 5 0 0 0 - - - 0;
+#X msg 62 70 tempo \$1 permin;
+#X floatatom 192 270 5 0 0 0 - - - 0;
+#X msg 175 244 1;
+#X msg 104 244 4;
+#X floatatom 282 141 5 0 0 0 - - - 0;
+#X obj 283 113 expr 1/$f1;
+#X msg 139 244 2;
+#X obj 282 45 loadbang;
+#X obj 192 297 vsl 15 128 44 300 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 515 351 makenote 0 200;
+#X obj 517 455 noteout 1;
+#N canvas 549 54 757 648 Velseq 0;
+#X obj 113 136 hradio 15 1 0 8 empty empty empty 1 -8 0 10 #fcfcfc
+#000000 #000000 0;
+#X obj 88 78 + 1;
+#X obj 266 180 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X floatatom 113 108 5 0 0 0 - - - 0;
+#X obj 116 16 int 0;
+#X obj 87 50 moses 7;
+#X obj 121 78 - 7, f 4;
+#X obj 118 -31 metro 1 120 permin;
+#X obj 266 159 tgl 15 0 empty empty empty 17 7 0 10 #fcfcfc #000000
+#000000 0 1;
+#X obj 113 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 99 406 int;
+#X floatatom 116 378 5 0 0 0 - - - 0;
+#X obj 101 322 route 0 1 2 3 4 5 6 7;
+#X obj 96 356 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000
+#000000;
+#X obj 128 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 141 406 int;
+#X floatatom 158 378 5 0 0 0 - - - 0;
+#X obj 138 356 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 143 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 182 406 int;
+#X floatatom 199 378 5 0 0 0 - - - 0;
+#X obj 179 356 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 158 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 223 406 int;
+#X floatatom 240 378 5 0 0 0 - - - 0;
+#X obj 220 356 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 173 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 263 405 int;
+#X floatatom 280 377 5 0 0 0 - - - 0;
+#X obj 260 355 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 188 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 305 405 int;
+#X floatatom 322 377 5 0 0 0 - - - 0;
+#X obj 302 355 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 203 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 346 405 int;
+#X floatatom 363 377 5 0 0 0 - - - 0;
+#X obj 343 355 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 218 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 387 405 int;
+#X floatatom 404 377 5 0 0 0 - - - 0;
+#X obj 384 355 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X floatatom 101 467 5 0 0 0 - - - 0;
+#X msg 114 -67 tempo \$1 permin;
+#X floatatom 244 133 5 0 0 0 - - - 0;
+#X msg 227 107 1;
+#X msg 156 107 4;
+#X floatatom 334 4 5 0 0 0 - - - 0;
+#X obj 335 -24 expr 1/$f1;
+#X msg 191 107 2;
+#X obj 334 -92 loadbang;
+#X obj 244 160 vsl 15 128 44 300 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 101 504 outlet;
+#X obj 48 -29 inlet;
+#X obj 205 484 outlet;
+#X obj 388 120 inlet;
+#X floatatom 397 190 5 0 0 0 - - - 0;
+#X connect 0 0 12 0;
+#X connect 1 0 4 1;
+#X connect 2 0 4 0;
+#X connect 2 0 54 0;
+#X connect 3 0 0 0;
+#X connect 4 0 3 0;
+#X connect 4 0 5 0;
+#X connect 5 0 1 0;
+#X connect 5 1 6 0;
+#X connect 6 0 4 1;
+#X connect 7 0 2 0;
+#X connect 8 0 7 0;
+#X connect 9 0 11 0;
+#X connect 10 0 42 0;
+#X connect 11 0 10 1;
+#X connect 12 0 13 0;
+#X connect 12 1 17 0;
+#X connect 12 2 21 0;
+#X connect 12 3 25 0;
+#X connect 12 4 29 0;
+#X connect 12 5 33 0;
+#X connect 12 6 37 0;
+#X connect 12 7 41 0;
+#X connect 13 0 10 0;
+#X connect 14 0 16 0;
+#X connect 15 0 42 0;
+#X connect 16 0 15 1;
+#X connect 17 0 15 0;
+#X connect 18 0 20 0;
+#X connect 19 0 42 0;
+#X connect 20 0 19 1;
+#X connect 21 0 19 0;
+#X connect 22 0 24 0;
+#X connect 23 0 42 0;
+#X connect 24 0 23 1;
+#X connect 25 0 23 0;
+#X connect 26 0 28 0;
+#X connect 27 0 42 0;
+#X connect 28 0 27 1;
+#X connect 29 0 27 0;
+#X connect 30 0 32 0;
+#X connect 31 0 42 0;
+#X connect 32 0 31 1;
+#X connect 33 0 31 0;
+#X connect 34 0 36 0;
+#X connect 35 0 42 0;
+#X connect 36 0 35 1;
+#X connect 37 0 35 0;
+#X connect 38 0 40 0;
+#X connect 39 0 42 0;
+#X connect 40 0 39 1;
+#X connect 41 0 39 0;
+#X connect 42 0 52 0;
+#X connect 43 0 7 0;
+#X connect 44 0 43 0;
+#X connect 45 0 48 0;
+#X connect 46 0 48 0;
+#X connect 47 0 7 1;
+#X connect 48 0 47 0;
+#X connect 49 0 48 0;
+#X connect 50 0 49 0;
+#X connect 51 0 44 0;
+#X connect 53 0 4 0;
+#X connect 55 0 56 0;
+#X connect 56 0 4 0;
+#X coords 0 -1 1 1 190 200 1 100 100;
+#X restore 602 66 pd Velseq;
+#X obj 764 361 makenote 0 200;
+#X obj 766 465 noteout 1;
+#N canvas 549 54 757 648 Velseq 0;
+#X obj 113 136 hradio 15 1 0 8 empty empty empty 1 -8 0 10 #fcfcfc
+#000000 #000000 0;
+#X obj 88 78 + 1;
+#X obj 266 180 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X floatatom 113 108 5 0 0 0 - - - 0;
+#X obj 116 16 int 0;
+#X obj 87 50 moses 7;
+#X obj 121 78 - 7, f 4;
+#X obj 118 -31 metro 1 120 permin;
+#X obj 266 159 tgl 15 0 empty empty empty 17 7 0 10 #fcfcfc #000000
+#000000 0 1;
+#X obj 113 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 99 406 int;
+#X floatatom 116 378 5 0 0 0 - - - 0;
+#X obj 101 322 route 0 1 2 3 4 5 6 7;
+#X obj 96 356 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000
+#000000;
+#X obj 128 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 141 406 int;
+#X floatatom 158 378 5 0 0 0 - - - 0;
+#X obj 138 356 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 143 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 182 406 int;
+#X floatatom 199 378 5 0 0 0 - - - 0;
+#X obj 179 356 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 158 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 223 406 int;
+#X floatatom 240 378 5 0 0 0 - - - 0;
+#X obj 220 356 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 173 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 263 405 int;
+#X floatatom 280 377 5 0 0 0 - - - 0;
+#X obj 260 355 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 188 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 305 405 int;
+#X floatatom 322 377 5 0 0 0 - - - 0;
+#X obj 302 355 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 203 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 346 405 int;
+#X floatatom 363 377 5 0 0 0 - - - 0;
+#X obj 343 355 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 218 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 387 405 int;
+#X floatatom 404 377 5 0 0 0 - - - 0;
+#X obj 384 355 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X floatatom 101 467 5 0 0 0 - - - 0;
+#X msg 114 -67 tempo \$1 permin;
+#X floatatom 244 133 5 0 0 0 - - - 0;
+#X msg 227 107 1;
+#X msg 156 107 4;
+#X floatatom 334 4 5 0 0 0 - - - 0;
+#X obj 335 -24 expr 1/$f1;
+#X msg 191 107 2;
+#X obj 334 -92 loadbang;
+#X obj 244 160 vsl 15 128 44 300 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 101 504 outlet;
+#X obj 48 -29 inlet;
+#X obj 205 484 outlet;
+#X connect 0 0 12 0;
+#X connect 1 0 4 1;
+#X connect 2 0 4 0;
+#X connect 2 0 54 0;
+#X connect 3 0 0 0;
+#X connect 4 0 3 0;
+#X connect 4 0 5 0;
+#X connect 5 0 1 0;
+#X connect 5 1 6 0;
+#X connect 6 0 4 1;
+#X connect 7 0 2 0;
+#X connect 8 0 7 0;
+#X connect 9 0 11 0;
+#X connect 10 0 42 0;
+#X connect 11 0 10 1;
+#X connect 12 0 13 0;
+#X connect 12 1 17 0;
+#X connect 12 2 21 0;
+#X connect 12 3 25 0;
+#X connect 12 4 29 0;
+#X connect 12 5 33 0;
+#X connect 12 6 37 0;
+#X connect 12 7 41 0;
+#X connect 13 0 10 0;
+#X connect 14 0 16 0;
+#X connect 15 0 42 0;
+#X connect 16 0 15 1;
+#X connect 17 0 15 0;
+#X connect 18 0 20 0;
+#X connect 19 0 42 0;
+#X connect 20 0 19 1;
+#X connect 21 0 19 0;
+#X connect 22 0 24 0;
+#X connect 23 0 42 0;
+#X connect 24 0 23 1;
+#X connect 25 0 23 0;
+#X connect 26 0 28 0;
+#X connect 27 0 42 0;
+#X connect 28 0 27 1;
+#X connect 29 0 27 0;
+#X connect 30 0 32 0;
+#X connect 31 0 42 0;
+#X connect 32 0 31 1;
+#X connect 33 0 31 0;
+#X connect 34 0 36 0;
+#X connect 35 0 42 0;
+#X connect 36 0 35 1;
+#X connect 37 0 35 0;
+#X connect 38 0 40 0;
+#X connect 39 0 42 0;
+#X connect 40 0 39 1;
+#X connect 41 0 39 0;
+#X connect 42 0 52 0;
+#X connect 43 0 7 0;
+#X connect 44 0 43 0;
+#X connect 45 0 48 0;
+#X connect 46 0 48 0;
+#X connect 47 0 7 1;
+#X connect 48 0 47 0;
+#X connect 49 0 48 0;
+#X connect 50 0 49 0;
+#X connect 51 0 44 0;
+#X connect 53 0 4 0;
+#X coords 0 -1 1 1 190 200 1 100 100;
+#X restore 870 35 pd Velseq;
+#X obj 972 370 random 7;
+#X floatatom 974 413 5 0 0 0 - - - 0;
+#X obj 975 592 makenote 0 200;
+#X obj 977 696 noteout 1;
+#N canvas 549 54 757 648 Velseq 0;
+#X obj 113 136 hradio 15 1 0 8 empty empty empty 1 -8 0 10 #fcfcfc
+#000000 #000000 0;
+#X obj 88 78 + 1;
+#X obj 266 180 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X floatatom 113 108 5 0 0 0 - - - 0;
+#X obj 116 16 int 0;
+#X obj 87 50 moses 7;
+#X obj 121 78 - 7, f 4;
+#X obj 118 -31 metro 1 120 permin;
+#X obj 266 159 tgl 15 0 empty empty empty 17 7 0 10 #fcfcfc #000000
+#000000 0 1;
+#X obj 113 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 99 406 int;
+#X floatatom 116 378 5 0 0 0 - - - 0;
+#X obj 101 322 route 0 1 2 3 4 5 6 7;
+#X obj 96 356 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000
+#000000;
+#X obj 128 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 141 406 int;
+#X floatatom 158 378 5 0 0 0 - - - 0;
+#X obj 138 356 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 143 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 182 406 int;
+#X floatatom 199 378 5 0 0 0 - - - 0;
+#X obj 179 356 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 158 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 223 406 int;
+#X floatatom 240 378 5 0 0 0 - - - 0;
+#X obj 220 356 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 173 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 263 405 int;
+#X floatatom 280 377 5 0 0 0 - - - 0;
+#X obj 260 355 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 188 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 305 405 int;
+#X floatatom 322 377 5 0 0 0 - - - 0;
+#X obj 302 355 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 203 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 346 405 int;
+#X floatatom 363 377 5 0 0 0 - - - 0;
+#X obj 343 355 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 218 153 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 387 405 int;
+#X floatatom 404 377 5 0 0 0 - - - 0;
+#X obj 384 355 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X floatatom 101 467 5 0 0 0 - - - 0;
+#X msg 114 -67 tempo \$1 permin;
+#X floatatom 244 133 5 0 0 0 - - - 0;
+#X msg 227 107 1;
+#X msg 156 107 4;
+#X floatatom 334 4 5 0 0 0 - - - 0;
+#X obj 335 -24 expr 1/$f1;
+#X msg 191 107 2;
+#X obj 334 -92 loadbang;
+#X obj 244 160 vsl 15 128 44 300 0 0 empty empty empty 0 -9 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 101 504 outlet;
+#X obj 48 -29 inlet;
+#X obj 205 484 outlet;
+#X obj 388 120 inlet;
+#X floatatom 397 190 5 0 0 0 - - - 0;
+#X connect 0 0 12 0;
+#X connect 1 0 4 1;
+#X connect 2 0 4 0;
+#X connect 2 0 54 0;
+#X connect 3 0 0 0;
+#X connect 4 0 3 0;
+#X connect 4 0 5 0;
+#X connect 5 0 1 0;
+#X connect 5 1 6 0;
+#X connect 6 0 4 1;
+#X connect 7 0 2 0;
+#X connect 8 0 7 0;
+#X connect 9 0 11 0;
+#X connect 10 0 42 0;
+#X connect 11 0 10 1;
+#X connect 12 0 13 0;
+#X connect 12 1 17 0;
+#X connect 12 2 21 0;
+#X connect 12 3 25 0;
+#X connect 12 4 29 0;
+#X connect 12 5 33 0;
+#X connect 12 6 37 0;
+#X connect 12 7 41 0;
+#X connect 13 0 10 0;
+#X connect 14 0 16 0;
+#X connect 15 0 42 0;
+#X connect 16 0 15 1;
+#X connect 17 0 15 0;
+#X connect 18 0 20 0;
+#X connect 19 0 42 0;
+#X connect 20 0 19 1;
+#X connect 21 0 19 0;
+#X connect 22 0 24 0;
+#X connect 23 0 42 0;
+#X connect 24 0 23 1;
+#X connect 25 0 23 0;
+#X connect 26 0 28 0;
+#X connect 27 0 42 0;
+#X connect 28 0 27 1;
+#X connect 29 0 27 0;
+#X connect 30 0 32 0;
+#X connect 31 0 42 0;
+#X connect 32 0 31 1;
+#X connect 33 0 31 0;
+#X connect 34 0 36 0;
+#X connect 35 0 42 0;
+#X connect 36 0 35 1;
+#X connect 37 0 35 0;
+#X connect 38 0 40 0;
+#X connect 39 0 42 0;
+#X connect 40 0 39 1;
+#X connect 41 0 39 0;
+#X connect 42 0 52 0;
+#X connect 43 0 7 0;
+#X connect 44 0 43 0;
+#X connect 45 0 48 0;
+#X connect 46 0 48 0;
+#X connect 47 0 7 1;
+#X connect 48 0 47 0;
+#X connect 49 0 48 0;
+#X connect 50 0 49 0;
+#X connect 51 0 44 0;
+#X connect 53 0 4 0;
+#X connect 55 0 56 0;
+#X connect 56 0 4 0;
+#X coords 0 -1 1 1 190 200 1 100 100;
+#X restore 1062 307 pd Velseq;
+#X obj 905 438 random 7;
+#X floatatom 907 481 5 0 0 0 - - - 0;
+#X obj 700 577 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X obj 704 693 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc
+#000000 #000000;
+#X floatatom 818 597 5 0 0 0 - - - 0;
+#X obj 641 476 spigot;
+#X obj 701 630 pipe 1 120 permin;
+#X obj 811 563 * 100;
+#X obj 806 510 random 4;
+#X msg 508 297 48;
+#X msg 763 311 62, f 5;
+#X msg 965 553 41;
+#X connect 0 0 12 0;
+#X connect 1 0 4 1;
+#X connect 2 0 4 0;
+#X connect 3 0 0 0;
+#X connect 4 0 3 0;
+#X connect 4 0 5 0;
+#X connect 5 0 1 0;
+#X connect 5 1 6 0;
+#X connect 6 0 4 1;
+#X connect 7 0 2 0;
+#X connect 8 0 7 0;
+#X connect 9 0 11 0;
+#X connect 10 0 42 0;
+#X connect 11 0 10 1;
+#X connect 12 0 13 0;
+#X connect 12 1 17 0;
+#X connect 12 2 21 0;
+#X connect 12 3 25 0;
+#X connect 12 4 29 0;
+#X connect 12 5 33 0;
+#X connect 12 6 37 0;
+#X connect 12 7 41 0;
+#X connect 13 0 10 0;
+#X connect 14 0 16 0;
+#X connect 15 0 42 0;
+#X connect 16 0 15 1;
+#X connect 17 0 15 0;
+#X connect 18 0 20 0;
+#X connect 19 0 42 0;
+#X connect 20 0 19 1;
+#X connect 21 0 19 0;
+#X connect 22 0 24 0;
+#X connect 23 0 42 0;
+#X connect 24 0 23 1;
+#X connect 25 0 23 0;
+#X connect 26 0 28 0;
+#X connect 27 0 42 0;
+#X connect 28 0 27 1;
+#X connect 29 0 27 0;
+#X connect 30 0 32 0;
+#X connect 31 0 42 0;
+#X connect 32 0 31 1;
+#X connect 33 0 31 0;
+#X connect 34 0 36 0;
+#X connect 35 0 42 0;
+#X connect 36 0 35 1;
+#X connect 37 0 35 0;
+#X connect 38 0 40 0;
+#X connect 39 0 42 0;
+#X connect 40 0 39 1;
+#X connect 41 0 39 0;
+#X connect 43 0 7 0;
+#X connect 44 0 43 0;
+#X connect 45 0 48 0;
+#X connect 46 0 48 0;
+#X connect 47 0 7 1;
+#X connect 48 0 47 0;
+#X connect 49 0 48 0;
+#X connect 50 0 49 0;
+#X connect 51 0 44 0;
+#X connect 52 0 53 0;
+#X connect 52 1 53 1;
+#X connect 54 0 72 0;
+#X connect 54 0 52 1;
+#X connect 54 0 68 0;
+#X connect 54 0 68 1;
+#X connect 55 0 56 0;
+#X connect 55 1 56 1;
+#X connect 57 0 73 0;
+#X connect 57 0 55 1;
+#X connect 57 1 58 0;
+#X connect 58 0 59 0;
+#X connect 59 0 54 1;
+#X connect 60 0 61 0;
+#X connect 60 1 61 1;
+#X connect 62 0 74 0;
+#X connect 62 0 60 1;
+#X connect 62 1 63 0;
+#X connect 63 0 64 0;
+#X connect 64 0 54 0;
+#X connect 65 0 69 0;
+#X connect 65 0 71 0;
+#X connect 66 0 57 0;
+#X connect 67 0 69 2;
+#X connect 68 0 65 0;
+#X connect 69 0 66 0;
+#X connect 70 0 67 0;
+#X connect 71 0 70 0;
+#X connect 72 0 52 0;
+#X connect 73 0 55 0;
+#X connect 74 0 60 0;

@@ -1,0 +1,65 @@
+#N canvas 658 133 843 486 12;
+#X obj 188 285 makenote;
+#X obj 191 96 hsl 128 15 0 127 0 0 empty empty empty -2 -8 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X floatatom 188 116 5 0 0 0 - - - 0;
+#X floatatom 214 162 5 0 0 0 - - - 0;
+#X floatatom 241 242 5 0 0 0 - - - 0;
+#X obj 240 186 hradio 15 1 0 8 empty empty empty 0 -8 0 10 #fcfcfc
+#000000 #000000 0;
+#X obj 241 219 expr 10*pow(2 \, $i1);
+#X obj 217 137 hsl 128 15 0 127 0 0 empty empty empty -2 -8 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 188 322 noteout;
+#X floatatom 319 300 5 0 0 0 - - - 0;
+#X obj 249 325 pgmout;
+#X floatatom 287 277 5 0 0 0 - - - 0;
+#X obj 291 252 hsl 128 15 0 127 0 0 empty empty empty -2 -8 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 188 60 notein;
+#X floatatom 17 63 5 0 0 0 - - - 0;
+#X floatatom 17 63 5 0 0 0 - - - 0;
+#X obj 69 171 spigot, f 8;
+#X obj 157 61 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000
+#000000;
+#X obj 22 146 hsl 128 15 0 127 0 0 empty empty empty -2 -8 0 10 #fcfcfc
+#000000 #000000 0 1;
+#X obj 59 249 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000
+#000000;
+#X floatatom 19 165 5 0 0 0 - - - 0;
+#X obj 44 103 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000
+#000000;
+#X obj 91 92 spigot;
+#X obj 17 37 ctlin 18;
+#X obj 20 187 + 1;
+#X obj 419 205 ctlin 19;
+#X obj 22 212 delay 1 2 msec;
+#X connect 0 0 8 0;
+#X connect 0 1 8 1;
+#X connect 1 0 2 0;
+#X connect 2 0 0 0;
+#X connect 3 0 0 1;
+#X connect 3 0 16 1;
+#X connect 3 0 21 0;
+#X connect 4 0 0 2;
+#X connect 5 0 6 0;
+#X connect 6 0 4 0;
+#X connect 7 0 3 0;
+#X connect 9 0 10 1;
+#X connect 9 0 8 2;
+#X connect 11 0 10 0;
+#X connect 12 0 11 0;
+#X connect 13 0 1 0;
+#X connect 13 1 7 0;
+#X connect 14 0 18 0;
+#X connect 16 0 21 0;
+#X connect 17 0 1 0;
+#X connect 18 0 20 0;
+#X connect 19 0 16 0;
+#X connect 20 0 24 0;
+#X connect 21 0 18 0;
+#X connect 21 0 2 0;
+#X connect 23 0 14 0;
+#X connect 24 0 26 0;
+#X connect 25 0 12 0;
+#X connect 26 0 19 0;

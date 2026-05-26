@@ -1,0 +1,11 @@
+#N canvas 683 244 450 300 12;
+#X obj 175 166 osc~ 440;
+#X obj 177 116 inlet;
+#X obj 176 215 outlet~;
+#X obj 176 140 unpack f f;
+#X obj 176 191 *~ 0;
+#X connect 0 0 4 0;
+#X connect 1 0 3 0;
+#X connect 3 0 0 0;
+#X connect 3 1 4 1;
+#X connect 4 0 2 0;

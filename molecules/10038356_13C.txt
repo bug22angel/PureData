@@ -1,0 +1,10 @@
+2-methylbutane; C5H12; 72.1488037109375 Dalton
+
+Atom	Meas.
+No.	Shift
+4	11.5
+1	21.9
+5	21.9
+2	29.9
+3	31.6
+
